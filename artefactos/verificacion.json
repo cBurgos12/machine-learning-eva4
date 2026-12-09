@@ -1,0 +1,28 @@
+{
+  "X_test": {
+    "n": 180,
+    "identicos_servicio": 180,
+    "identicos_version_ingenua": 180,
+    "difieren_servicio": [],
+    "difieren_version_ingenua": []
+  },
+  "casos_especiales": {
+    "n": 14,
+    "identicos_servicio": 14,
+    "identicos_version_ingenua": 11,
+    "difieren_servicio": [],
+    "difieren_version_ingenua": [
+      "LLEGÓ RÁPIDO, ¡INCREÍBLE!",
+      "palabra con espacio no separable",
+      "ÉXITO TOTAL, MÁS QUE BUENO"
+    ]
+  },
+  "servicio_vs_keras": {
+    "misma_clase_en_todo_X_test": true,
+    "coincidencias": 180,
+    "n": 180,
+    "accuracy_servicio": 1.0,
+    "accuracy_keras": 1.0,
+    "max_dif_probabilidad": 0.0007178187370300293
+  }
+}

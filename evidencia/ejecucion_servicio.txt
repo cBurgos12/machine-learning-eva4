@@ -1,0 +1,27 @@
+$ uvicorn app:app --port 8000
+
+$ curl -s http://127.0.0.1:8000/salud
+{"estado":"ok","modelo":"modelo_dr.tflite","version_modelo":"11988a21be34","tamano_vocabulario":434,"segundos_activo":3.7}
+
+$ curl -s -X POST http://127.0.0.1:8000/clasificar -H 'Content-Type: application/json' -d '{"texto": "La licuadora es decepcionante, no comprare mas aqui"}'
+{"clase":"malo","probabilidades":{"malo":0.7206,"bueno":0.2751,"neutro":0.0042},"palabras_desconocidas":2,"version_modelo":"11988a21be34","latencia_ms":0.504}
+
+$ curl -s -X POST http://127.0.0.1:8000/clasificar -H 'Content-Type: application/json' -d '{"texto": "El teclado es muy bueno, lo mejor que he gastado en todo el mes y eso que estamos a 3"}'
+{"clase":"bueno","probabilidades":{"malo":0.0002,"bueno":0.9991,"neutro":0.0008},"palabras_desconocidas":3,"version_modelo":"11988a21be34","latencia_ms":0.315}
+
+$ curl -s -X POST http://127.0.0.1:8000/clasificar -H 'Content-Type: application/json' -d '{"texto": "El notebook es bueno, pero esperaba algo mejor"}'
+{"clase":"neutro","probabilidades":{"malo":0.0009,"bueno":0.0026,"neutro":0.9965},"palabras_desconocidas":0,"version_modelo":"11988a21be34","latencia_ms":0.308}
+
+$ curl -s -X POST http://127.0.0.1:8000/clasificar -H 'Content-Type: application/json' -d '{"texto": "La tornamesa es de muy mala calidad, no la volveria a comprar"}'
+{"clase":"malo","probabilidades":{"malo":0.9907,"bueno":0.0093,"neutro":0.0},"palabras_desconocidas":1,"version_modelo":"11988a21be34","latencia_ms":0.329}
+
+$ curl -s -X POST http://127.0.0.1:8000/clasificar -H 'Content-Type: application/json' -d '{"texto": "Un asco el servicio y ni hablar de la mesa, no vale la pena por lo que pague"}'
+{"clase":"malo","probabilidades":{"malo":0.9999,"bueno":0.0001,"neutro":0.0},"palabras_desconocidas":4,"version_modelo":"11988a21be34","latencia_ms":0.259}
+
+# Entrada inválida (vacío)
+$ curl -s -w ' [HTTP %{http_code}]' -X POST .../clasificar -d '{"texto": ""}'
+{"detail":[{"type":"string_too_short","loc":["body","texto"],"msg":"String should have at least 1 character","input":"","ctx":{"min_length":1}}]} [HTTP 422]
+
+# Entrada inválida (solo espacios)
+$ curl -s -w ' [HTTP %{http_code}]' -X POST .../clasificar -d '{"texto": "   "}'
+{"detail":[{"type":"value_error","loc":["body","texto"],"msg":"Value error, el comentario no puede estar vacío ni contener solo espacios","input":"   ","ctx":{"error":{}}}]} [HTTP 422]

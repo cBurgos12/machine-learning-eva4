@@ -1,0 +1,8 @@
+...........
+accuracy en subconjunto fijo (90 comentarios): 1.0000
+.
+latencia de punta a punta: media=5.00 ms  p95=6.29 ms
+.
+tamaño del modelo: 55.6 KB (máximo 81.9 KB)
+.
+14 passed in 1.91s

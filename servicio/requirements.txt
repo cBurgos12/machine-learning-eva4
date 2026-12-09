@@ -1,0 +1,8 @@
+# Dependencias del servicio y de las pruebas (sin TensorFlow)
+ai-edge-litert>=2.0
+numpy>=2.0
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+pytest>=8.0
+httpx>=0.27

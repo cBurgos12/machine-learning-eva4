@@ -1,0 +1,10 @@
+# Solo para optimizar y medir (no se instala en el servidor)
+tensorflow==2.21.*
+tf2onnx>=1.17
+onnx
+onnxruntime>=1.29
+ai-edge-litert>=2.0
+scikit-learn
+pandas
+numpy
+psutil

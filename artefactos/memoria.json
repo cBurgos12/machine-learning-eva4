@@ -1,0 +1,14 @@
+{
+  "TFLite dynamic range (ai-edge-litert)": {
+    "arranque_s": 0.07,
+    "rss_mb": 45.5
+  },
+  "ONNX int8 (onnxruntime)": {
+    "arranque_s": 0.1,
+    "rss_mb": 69.9
+  },
+  "Keras .keras (TensorFlow)": {
+    "arranque_s": 3.21,
+    "rss_mb": 780.9
+  }
+}

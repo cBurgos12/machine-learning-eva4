@@ -1,0 +1,317 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796661105.371451    3887 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796661105.372144    3887 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796661106.534879    3887 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796661106.535206    3887 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Equipo: {'cpu': 'Intel(R) Xeon(R) Processor @ 2.10GHz', 'nucleos_logicos': 4, 'memoria_gb': 15.7, 'so': 'Linux 6.18.44-fc-v1300', 'python': '3.13.18', 'tensorflow': '2.21.0', 'onnxruntime': '1.32.0', 'hilos_usados_en_medicion': 1}
+E0000 00:00:1796661107.581008    3887 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+Datos: {'filas': 1200, 'duplicados_exactos': 228, 'n_train': 1020, 'n_test': 180, 'test_textos_tambien_en_train': 61, 'test_textos_unicos_no_vistos': 119, 'tamano_vocabulario': 434}
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ embedding (Embedding)           │ (None, 20, 16)         │        32,000 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ lstm (LSTM)                     │ (None, 32)             │         6,272 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 16)             │           528 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 3)              │            51 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 116,555 (455.30 KB)
+ Trainable params: 38,851 (151.76 KB)
+ Non-trainable params: 0 (0.00 B)
+ Optimizer params: 77,704 (303.54 KB)
+E0000 00:00:1796661108.081121    3887 util.cc:131] oneDNN supports DT_BOOL only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+Base (.keras)                          acc=1.0000 tam=487.4KB gz=246.5KB media=45.880ms p95=66.692ms
+(model.predict() por comentario: media=61.89ms p95=78.69ms)
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Saved artifact at '/tmp/tmpkerrmfkg'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 20), dtype=tf.int32, name='keras_tensor_5')
+Output Type:
+  TensorSpec(shape=(1, 3), dtype=tf.float32, name=None)
+Captures:
+  139704381431952: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381437520: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381430608: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381430032: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381439632: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381427920: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381432144: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381427152: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381429456: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/tmp/venv/lib/python3.13/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+TFLite float32 (referencia de tamaño)  acc=1.0000 tam=163.8KB gz=144.2KB media=0.056ms p95=0.076ms
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Saved artifact at '/tmp/tmp50pjpc_3'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 20), dtype=tf.int32, name='keras_tensor_11')
+Output Type:
+  TensorSpec(shape=(1, 3), dtype=tf.float32, name=None)
+Captures:
+  139704381438672: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381438864: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381435408: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381435792: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381428496: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381427728: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381428880: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381430800: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381434256: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/tmp/venv/lib/python3.13/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+TFLite cuantificado (dynamic range int8) acc=1.0000 tam=55.6KB gz=38.9KB media=0.076ms p95=0.101ms
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Saved artifact at '/tmp/tmpso1glmb4'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 20), dtype=tf.int32, name='keras_tensor_17')
+Output Type:
+  TensorSpec(shape=(1, 3), dtype=tf.float32, name=None)
+Captures:
+  139704381436176: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381427536: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381437136: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704376066896: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704376069008: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704376069776: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704376068240: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704376069200: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704376067856: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/tmp/venv/lib/python3.13/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+TFLite cuantificado (float16)          acc=1.0000 tam=89.5KB gz=74.0KB media=0.045ms p95=0.057ms
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Saved artifact at '/tmp/tmpaj6zq1_y'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 20), dtype=tf.int32, name='keras_tensor_28')
+Output Type:
+  TensorSpec(shape=(1, 3), dtype=tf.float32, name=None)
+Captures:
+  139704381439056: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381436944: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381435408: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381433680: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381429840: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381428496: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381439824: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381439440: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704381435792: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tf2onnx.tf_loader:TF freezing failed. Attempting to fix freezing errors.
+WARNING:tf2onnx.tf_loader:Removed SelectV2 sequential/lstm/AssignVariableOp
+Podado 50 % + fine-tuning              acc=1.0000 tam=487.2KB gz=190.4KB media=50.643ms p95=71.484ms
+   sin fine-tuning=1.0000  sparsity real matrices=0.500 total=0.498
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Saved artifact at '/tmp/tmpgaix0ygt'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 20), dtype=tf.int32, name='keras_tensor_39')
+Output Type:
+  TensorSpec(shape=(1, 3), dtype=tf.float32, name=None)
+Captures:
+  139704372099408: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704372100560: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704740419280: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704740421392: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704740427536: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704740422736: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704740426576: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704740419856: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704740424656: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tf2onnx.tf_loader:TF freezing failed. Attempting to fix freezing errors.
+WARNING:tf2onnx.tf_loader:Removed SelectV2 sequential/lstm/AssignVariableOp
+Podado 80 % + fine-tuning              acc=1.0000 tam=487.2KB gz=147.2KB media=49.095ms p95=68.527ms
+   sin fine-tuning=0.6722  sparsity real matrices=0.800 total=0.797
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Saved artifact at '/tmp/tmpq6kyk31_'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 20), dtype=tf.int32, name='keras_tensor_50')
+Output Type:
+  TensorSpec(shape=(1, 3), dtype=tf.float32, name=None)
+Captures:
+  139704740419664: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368641424: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368642768: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368638544: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368642960: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368643728: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368642576: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368637968: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368639696: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+WARNING:tensorflow:5 out of the last 13 calls to <function Trainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x7f0f7485c4a0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:5 out of the last 13 calls to <function Trainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x7f0f7485c4a0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Saved artifact at '/tmp/tmpu4sgafih'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 20), dtype=tf.int32, name='keras_tensor_56')
+Output Type:
+  TensorSpec(shape=(1, 3), dtype=tf.float32, name=None)
+Captures:
+  139704372100560: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704357502608: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368627792: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368640848: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368642192: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368643536: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368627984: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368643344: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  139704368640272: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/tmp/venv/lib/python3.13/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tf2onnx.tf_loader:TF freezing failed. Attempting to fix freezing errors.
+WARNING:tf2onnx.tf_loader:Removed SelectV2 sequential/lstm/AssignVariableOp
+Podado 95 % + fine-tuning              acc=0.5222 tam=487.2KB gz=123.0KB media=52.541ms p95=70.959ms
+   sin fine-tuning=0.3333  sparsity real matrices=0.950 total=0.946
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tf2onnx.tf_loader:TF freezing failed. Attempting to fix freezing errors.
+WARNING:tf2onnx.tf_loader:Removed SelectV2 sequential/lstm/AssignVariableOp
+ONNX Runtime (float32)                 acc=1.0000 tam=168.3KB gz=143.4KB media=0.357ms p95=0.655ms
+   ONNX misma clase que Keras en todo X_test: True  max |dif|: 1.1920928955078125e-07
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+WARNING:root:Inference failed or unsupported type to quantize for tensor 'sequential/lstm/ExpandDims:0', type is tensor_type {
+  elem_type: 9
+  shape {
+    dim {
+      dim_param: "unk__1569"
+    }
+    dim {
+      dim_value: 20
+    }
+    dim {
+      dim_value: 1
+    }
+  }
+}
+.
+ONNX Runtime + cuantificación dinámica int8 acc=1.0000 tam=66.5KB gz=37.6KB media=0.260ms p95=0.290ms
+
+======================================================================================================================
+Variante                                          Acc    Δpp       KB   gzipKB   inf.KB   media     p95  C  V  R
+Base (.keras)                                  1.0000   0.00    487.4    246.5    163.8  45.880  66.692  ✓  ✗  ✗
+TFLite float32 (referencia de tamaño)          1.0000   0.00    163.8    144.2    163.8   0.056   0.076  ✓  ✓  ✗
+TFLite cuantificado (dynamic range int8)       1.0000   0.00     55.6     38.9     55.6   0.076   0.101  ✓  ✓  ✓
+TFLite cuantificado (float16)                  1.0000   0.00     89.5     74.0     89.5   0.045   0.057  ✓  ✓  ✗
+Podado 50 % + fine-tuning                      1.0000   0.00    487.2    190.4    164.0  50.643  71.484  ✓  ✗  ✗
+Podado 80 % + fine-tuning                      1.0000   0.00    487.2    147.2    164.0  49.095  68.527  ✓  ✗  ✗
+Podado 95 % + fine-tuning                      0.5222 -47.78    487.2    123.0    164.0  52.541  70.959  ✗  ✗  ✗
+ONNX Runtime (float32)                         1.0000   0.00    168.3    143.4    168.3   0.357   0.655  ✓  ✓  ✗
+ONNX Runtime + cuantificación dinámica int8    1.0000   0.00     66.5     37.6     66.5   0.260   0.290  ✓  ✓  ✓
+
+Resultados guardados en /tmp/e4/proyecto/artefactos/resultados.json

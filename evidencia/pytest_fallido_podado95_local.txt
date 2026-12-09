@@ -1,0 +1,18 @@
+...........F..                                                           [100%]
+=================================== FAILURES ===================================
+________________________ test_accuracy_subconjunto_fijo ________________________
+
+    def test_accuracy_subconjunto_fijo():
+        aciertos = [pedir(c["texto"])["clase"] == c["clase"] for c in SUBCONJUNTO]
+        acc = float(np.mean(aciertos))
+        print(f"\naccuracy en subconjunto fijo ({len(aciertos)} comentarios): {acc:.4f}")
+>       assert acc >= ACC_MIN
+E       assert 0.28888888888888886 >= 0.98
+
+tests/test_servicio.py:83: AssertionError
+----------------------------- Captured stdout call -----------------------------
+
+accuracy en subconjunto fijo (90 comentarios): 0.2889
+=========================== short test summary info ============================
+FAILED tests/test_servicio.py::test_accuracy_subconjunto_fijo - assert 0.2888...
+1 failed, 13 passed in 1.93s

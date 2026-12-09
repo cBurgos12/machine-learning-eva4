@@ -1,0 +1,362 @@
+[
+ {
+  "texto": "La impresora superó mis expectativas, calidad muy buena",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La carcasa para el telefono no es gran cosa pero tampoco es malo, cumple lo justo",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La silla Cumple con su funcion, pero esperaba un poco mas por el precio",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La tableta la publicidad promete mucho y la realidad es muy distinta",
+  "clase": "malo"
+ },
+ {
+  "texto": "El notebook El producto estabien, pero el diseño es sencillo",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El smartwatch esperaba algo mejor considerando el precio que pagué",
+  "clase": "malo"
+ },
+ {
+  "texto": "La tele esperaba algo mejor considerando el precio que pagué",
+  "clase": "malo"
+ },
+ {
+  "texto": "El monitor Al revisar el pago me encontré con un cobro que no tenía contemplado, vaya sorpresa",
+  "clase": "malo"
+ },
+ {
+  "texto": "El monitor está bien, aunque esperaba un poco más por el precio",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La mochila Cumple con lo que promete, totalmente recomendado",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La carcasa para el telefono cumple, aunque la terminación podría ser un poco mejor",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El mouse increíble, mucho mejor de lo que pensé",
+  "clase": "bueno"
+ },
+ {
+  "texto": "Los audífonos sin duda vale cada peso, lo recomiendo a ojos cerrados",
+  "clase": "bueno"
+ },
+ {
+  "texto": "El joystick no lo recomiendo para nada, una pérdida de dinero",
+  "clase": "malo"
+ },
+ {
+  "texto": "La mesa el envío se demoró un mes y llegó defectuoso",
+  "clase": "malo"
+ },
+ {
+  "texto": "La cafetera Esperaba algo mejor, pero cumple con su funcion",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La tornamesa el diseño es sencillo y cumple con lo mínimo necesario",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La impresora Estoy muy satisfecho con mi compra, el producto llego impecable y sin problemas",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La cafetera Cumple, aunque la terminación y unos pequeños detalles podrían ser un poco mejor",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La tableta ni bueno ni malo, está dentro de lo esperado",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La tele Me parece una verguenza que vendan cosas en estas condiciones",
+  "clase": "malo"
+ },
+ {
+  "texto": "La mochila El vendedor desaparecio justo cuando necesitaba ayuda",
+  "clase": "malo"
+ },
+ {
+  "texto": "Los audífonos al principio parecía estar bien pero a la semana dejó de servir",
+  "clase": "malo"
+ },
+ {
+  "texto": "El monitor Me parece una verguenza que vendan cosas en estas condiciones",
+  "clase": "malo"
+ },
+ {
+  "texto": "La plancha Sinceramente esperaba una experiencia mucho más satisfactoria",
+  "clase": "malo"
+ },
+ {
+  "texto": "El joystick estoy encantado con la compra, todo llegó impecable",
+  "clase": "bueno"
+ },
+ {
+  "texto": "El smartwatch Esta bien, aunque hay opciones similares en el mercado a menor precio",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El notebook muy buena calidad, se nota que es un producto duradero",
+  "clase": "bueno"
+ },
+ {
+  "texto": "El smartwatch cumple lo básico, no tengo quejas pero tampoco entusiasmo",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El notebook muy decepcionado, no es lo que se mostraba en la foto",
+  "clase": "malo"
+ },
+ {
+  "texto": "La silla terrible experiencia, nunca más compro aquí",
+  "clase": "malo"
+ },
+ {
+  "texto": "La carcasa para el telefono Me sorprendio, esperaba menos por el precio",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La mesa La descripcion del articulo que compre resulto ser bastante engañoso no lo recomiendo para nada",
+  "clase": "malo"
+ },
+ {
+  "texto": "La silla se rompió al primer uso, calidad muy mala",
+  "clase": "malo"
+ },
+ {
+  "texto": "La carcasa para el telefono Para lo que se fabrico esta bien, para cualquier otra cosa no",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La cafetera es correcto, aunque hay opciones similares en el mercado",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La tableta La presentacion parece hecha por un niño, mi hermana pequeña haria un mejor trabajo",
+  "clase": "malo"
+ },
+ {
+  "texto": "El mouse Me sorprendio, esperaba menos por el precio",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La silla para el uso ocasional que le doy, es suficiente",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El monitor Es muy buen producto, lo compraria denuevo solo por lo bueno que es",
+  "clase": "bueno"
+ },
+ {
+  "texto": "El cargador llegó en perfecto estado y funciona de maravilla",
+  "clase": "bueno"
+ },
+ {
+  "texto": "El videojuego horrible, no sirve y no hay forma de contactar soporte",
+  "clase": "malo"
+ },
+ {
+  "texto": "La tornamesa no tengo una opinión fuerte, simplemente hace lo que debe",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El notebook ni bueno ni malo, está dentro de lo esperado",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La mochila es un producto normal, hace lo que dice la descripción",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La carcasa para el telefono Es muy buen producto, lo compraria denuevo solo por lo bueno que es",
+  "clase": "bueno"
+ },
+ {
+  "texto": "El parlante cumple lo básico, no tengo quejas pero tampoco entusiasmo",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El parlante No entiendo como pueden ofrecer algo asi a sus clientes",
+  "clase": "malo"
+ },
+ {
+  "texto": "El monitor muy decepcionado, no es lo que se mostraba en la foto",
+  "clase": "malo"
+ },
+ {
+  "texto": "El joystick Me sorprendio, esperaba menos por el precio",
+  "clase": "bueno"
+ },
+ {
+  "texto": "Los audífonos Ni bueno ni malo, está dentro del promedio",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El smartwatch funciona como se espera, sin nada que destacar",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La mochila LLegó bien empacado, el producto en sí es uno mas del montón",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La tornamesa superó mis expectativas, calidad muy buena",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La silla gamer Termine buscando otro sitio para comprar por culpa del mal servicio de atencion al cliente de este lugar",
+  "clase": "malo"
+ },
+ {
+  "texto": "El parlante funciona excelente y llegó antes de lo esperado",
+  "clase": "bueno"
+ },
+ {
+  "texto": "El teclado funciona excelente y llegó antes de lo esperado",
+  "clase": "bueno"
+ },
+ {
+  "texto": "El videojuego funciona excelente y llegó antes de lo esperado",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La tele el envío se demoró un mes y llegó defectuoso",
+  "clase": "malo"
+ },
+ {
+  "texto": "El smartwatch gran calidad y muy fácil de usar desde el primer día",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La tele Me cambiaron la condiciones del pedido sin avisarme antes y ahora tendre que pagar un extra",
+  "clase": "malo"
+ },
+ {
+  "texto": "El joystick tenía dudas antes de comprarlo y resultó mucho mejor de lo que imaginé",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La carcasa para el telefono está bien, aunque esperaba un poco más por el precio",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El smartwatch Hace su trabajo, nada sorprendente",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La plancha muy decepcionado, no es lo que se mostraba en la foto",
+  "clase": "malo"
+ },
+ {
+  "texto": "La tableta Cumple, aunque la terminación y unos pequeños detalles podrían ser un poco mejor",
+  "clase": "neutro"
+ },
+ {
+  "texto": "Las zapatillas El vendedor desaparecio justo cuando necesitaba ayuda",
+  "clase": "malo"
+ },
+ {
+  "texto": "La mesa Sin lugar a duda vale cada peso que uno pueda invertir en esto, lo recomiendo a ojos cerrados",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La impresora muy decepcionado, no es lo que se mostraba en la foto",
+  "clase": "malo"
+ },
+ {
+  "texto": "El videojuego quedé feliz con la compra, todo perfecto",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La mochila Me parece una verguenza que vendan cosas en estas condiciones",
+  "clase": "malo"
+ },
+ {
+  "texto": "El videojuego Funciona en su totalidad, con un buen rendimiento y calidad",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La aspiradora LLegó bien empacado, el producto en sí es uno mas del montón",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La tornamesa cumple, aunque la terminación podría ser un poco mejor",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La aspiradora producto estándar, similar a otros que he comprado antes",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La tornamesa Justo lo que necesitaba y a muy buen precio",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La silla Mejor seguir buscando ya que hay opciones mucho mejores por el mismo precio",
+  "clase": "malo"
+ },
+ {
+  "texto": "Los lentes no cumple lo que promete, totalmente decepcionante",
+  "clase": "malo"
+ },
+ {
+  "texto": "La mesa Muy buena atención, rapida y el producto en perfectas condiciones",
+  "clase": "bueno"
+ },
+ {
+  "texto": "El teclado no cumple lo que promete, totalmente decepcionante",
+  "clase": "malo"
+ },
+ {
+  "texto": "Los lentes no es gran cosa pero tampoco es malo, cumple lo justo",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La silla excelente producto, lo volvería a comprar sin dudar",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La silla gamer Para lo que se fabrico esta bien, para cualquier otra cosa no",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La licuadora el material se ve barato y ya se está despegando",
+  "clase": "malo"
+ },
+ {
+  "texto": "La aspiradora Termine buscando otro sitio para comprar por culpa del mal servicio de atencion al cliente de este lugar",
+  "clase": "malo"
+ },
+ {
+  "texto": "La aspiradora El producto estabien, pero el diseño es sencillo",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El notebook superó mis expectativas, calidad muy buena",
+  "clase": "bueno"
+ },
+ {
+  "texto": "La plancha está bien, aunque esperaba un poco más por el precio",
+  "clase": "neutro"
+ },
+ {
+  "texto": "La aspiradora está bien, aunque esperaba un poco más por el precio",
+  "clase": "neutro"
+ },
+ {
+  "texto": "El parlante no tengo una opinión fuerte, simplemente hace lo que debe",
+  "clase": "neutro"
+ }
+]
