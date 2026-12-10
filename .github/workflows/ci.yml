@@ -17,5 +17,5 @@ jobs:
           cache-dependency-path: servicio/requirements.txt
       - name: Instalar dependencias (sin TensorFlow)
         run: pip install -r requirements.txt
-      - name: Pruebas: formato, entradas inválidas, vectorizado, accuracy, latencia p95 y tamaño
+      - name: Ejecutar pruebas (formato, entradas, vectorizado, accuracy, latencia y tamano)
         run: pytest -q -rA -s
